@@ -23,6 +23,5 @@ dist-ssr
 *.sln
 *.sw?
 
-.claude/
 resume_reign.pdf
 *_private.pdf
