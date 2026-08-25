@@ -10,7 +10,7 @@ export const profile = {
     'system that a municipal revenue office still runs on every day.',
   location: 'Accra, Ghana. Open to remote.',
   email: 'koomsontheophilus17@gmail.com',
-  resumeUrl: null,
+  resumeUrl: '/resume.pdf',
 }
 
 export const socials = [
