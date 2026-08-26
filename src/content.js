@@ -1,5 +1,4 @@
-// Site content. Everything the visitor reads comes from this file.
-// Don't put a phone number or anyone else's details in here, it goes public.
+// All the text for the site lives here.
 
 export const profile = {
   name: 'Theophilus Reign Koomson',
@@ -86,7 +85,5 @@ export const projects = [
   },
 ]
 
-// Get a free key at web3forms.com and paste it here to have the form mail you.
-// Safe to commit: it only allows sending to the address you registered.
-// Left as null, the form opens the visitor's mail client instead.
+// web3forms.com access key. Without one the form falls back to mailto.
 export const WEB3FORMS_KEY = null

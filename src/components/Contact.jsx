@@ -19,7 +19,7 @@ export default function Contact() {
     // Honeypot.
     if (data.get('botcheck')) return
 
-    // No key set, fall back to the visitor's mail client.
+    // No key yet, fall back to mailto.
     if (!WEB3FORMS_KEY) {
       const subject = encodeURIComponent(`Portfolio enquiry from ${data.get('name')}`)
       const body = encodeURIComponent(`${data.get('message')}\n\n— ${data.get('name')} (${data.get('email')})`)
