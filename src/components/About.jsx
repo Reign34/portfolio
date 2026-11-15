@@ -13,6 +13,23 @@ export default function About() {
         </div>
 
         <div className="space-y-7">
+          {profile.aboutPhoto && (
+            <div className="relative max-w-[260px]">
+              <div
+                aria-hidden
+                className="absolute -inset-2 rounded-[1.25rem] bg-accent/8 blur-xl"
+              />
+              <img
+                src={profile.aboutPhoto}
+                alt={profile.name}
+                width="640"
+                height="800"
+                loading="lazy"
+                className="relative aspect-square w-full rounded-xl border border-line object-cover"
+              />
+            </div>
+          )}
+
           {skills.map((skill) => (
             <div key={skill.group}>
               <h3 className="mb-3 font-mono text-xs uppercase tracking-widest text-accent">
