@@ -10,6 +10,8 @@ export const profile = {
   location: 'Accra, Ghana. Open to remote.',
   email: 'koomsontheophilus17@gmail.com',
   resumeUrl: '/resume.pdf',
+  // Drop a photo in public/ and point at it, e.g. '/portrait.jpg'.
+  portrait: null,
 }
 
 export const socials = [
