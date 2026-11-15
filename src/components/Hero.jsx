@@ -68,7 +68,7 @@ export default function Hero() {
               alt={profile.name}
               width="640"
               height="800"
-              className="relative aspect-square w-full rounded-2xl border border-line object-cover md:aspect-[4/5]"
+              className="relative aspect-[4/5] w-full rounded-2xl border border-line object-cover"
             />
           </div>
         )}

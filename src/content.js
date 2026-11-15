@@ -11,7 +11,7 @@ export const profile = {
   email: 'koomsontheophilus17@gmail.com',
   resumeUrl: '/resume.pdf',
   // Photos live in public/. e.g. '/portrait.jpg'
-  portrait: null,
+  portrait: '/portrait.jpg',
   aboutPhoto: null,
 }
 
