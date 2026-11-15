@@ -12,7 +12,7 @@ export const profile = {
   resumeUrl: '/resume.pdf',
   // Photos live in public/. e.g. '/portrait.jpg'
   portrait: '/portrait.jpg',
-  aboutPhoto: null,
+  aboutPhoto: '/about.jpg',
 }
 
 export const socials = [

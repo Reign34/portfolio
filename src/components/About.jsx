@@ -21,7 +21,7 @@ export default function About() {
               />
               <img
                 src={profile.aboutPhoto}
-                alt={profile.name}
+                alt=""
                 width="640"
                 height="800"
                 loading="lazy"
