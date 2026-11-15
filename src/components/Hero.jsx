@@ -13,7 +13,7 @@ export default function Hero() {
 
       <div
         className={`relative grid w-full items-center gap-8 ${
-          profile.portrait ? 'md:grid-cols-[1.3fr_0.7fr] md:gap-14' : ''
+          profile.portrait ? 'sm:grid-cols-[1.35fr_0.65fr] sm:gap-10 md:gap-14' : ''
         }`}
       >
         <div>
@@ -61,7 +61,7 @@ export default function Hero() {
         </div>
 
         {profile.portrait && (
-          <div className="relative order-first mx-auto w-32 sm:w-40 md:order-last md:mx-0 md:w-full md:max-w-xs">
+          <div className="relative order-first mx-auto w-32 sm:order-last sm:mx-0 sm:w-full sm:max-w-[220px] md:max-w-xs">
             <div aria-hidden className="absolute -inset-3 rounded-[1.5rem] bg-accent/10 blur-2xl" />
             <img
               src={profile.portrait}
